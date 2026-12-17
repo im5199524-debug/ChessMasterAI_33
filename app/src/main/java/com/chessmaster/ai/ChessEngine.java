@@ -2,7 +2,6 @@ package com.chessmaster.ai;
 
 import java.util.ArrayList;
 import java.util.List;
-github.com/im5199524-debug/ChessMasterAI_33/edit/main/ChessEngine.java
 /**
  * A compact, self-contained chess engine: FEN parsing, full legal move
  * generation (castling, en passant, promotion, check detection), and a
